@@ -1,0 +1,81 @@
+/* первые два задания обьеденнены 
+body{
+    display: flex;
+    justify-content: center;
+}
+
+
+button{
+    display: flex;
+    align-items: center;
+    padding: 4px 14px;
+    margin-top: 200px;
+
+    background-color: rgba(177, 21, 0, 0.678);
+    border-radius: 16px;
+
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: rgba(0, 128, 0, 0.404);
+    transform: scale(1.02);
+}
+
+button > p{
+    margin-right: 4px;
+    font-size: 13px;
+}
+
+.withoutClick{
+   display: flex;
+}
+
+.afterClick{
+    display: none;
+} */
+
+
+
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+
+.chat-top{
+    display: flex;
+}
+
+.chat-top > .chat-input{
+    margin-right: 10px;
+}
+.chat-top > .chat-input > input{
+    height: 20px;
+    border: 2px solid rgba(54, 226, 226, 0.493);
+}
+
+.chat-top > .chat-btn-send > button{
+    background-color: rgba(54, 226, 226, 0.493);
+    padding: 5px;
+    border: none;
+
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.chat{
+    margin-top: 10px;
+
+    border: 2px solid rgba(54, 226, 226, 0.493);
+    height: 300px;
+}
+
+.chat-btn-geo > button{
+    background-color: rgba(54, 226, 226, 0.493);
+    padding: 5px;
+    border: none;
+
+    font-weight: 500;
+}
